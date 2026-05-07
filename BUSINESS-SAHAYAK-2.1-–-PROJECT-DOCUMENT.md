@@ -2,7 +2,7 @@
 ## The Dual-Mode Hybrid Platform 
 
 **Version:** 2.1  
-**Date:** 07/05/2026  
+**Date:** 05/05/2026  
 **Status:** Draft
 
 ---
