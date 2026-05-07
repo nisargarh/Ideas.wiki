@@ -112,10 +112,19 @@ _To empower 10 million small business owners in India by 2030 with a simple, aff
 | Manual WhatsApp | Free | Customers call repeatedly for status | Auto‑notification on status change (e.g., “Motherboard replaced – ready for pickup”) |
 
 ---
+Below is the complete, updated version of the **Business Sahayak** product document, including the newly added **Business Improvement Features** module.  
+
+All existing content is preserved. The new module is added as **Module 5.4.5 – Business Improvement & Performance Analytics** under **Phase 4 (AI & Voice for Low‑Literacy Users)**.  
+
+The feature tables follow the required format: **Sub‑feature** and **Description**.  
+
+---
+
+
 
 ## 5. Detailed Features by Phase (Modules & Sub‑features)
 
-### 5.1 Phase 1- Core Multi‑Channel Messaging 
+### 5.1 Phase 1 – Core Multi‑Channel Messaging
 
 #### Module 5.1.1 – Unified Multi‑Channel Broadcast Engine
 
@@ -158,7 +167,7 @@ _To empower 10 million small business owners in India by 2030 with a simple, aff
 
 ### 5.2 Phase 2 – Software MVP
 
-_Adds credit ledger, inventory management, billing, and daily reporting. Same tech stack as Phase 1._
+Adds credit ledger, inventory management, billing, and daily reporting. Same tech stack as Phase 1.
 
 #### Module 5.2.1 – Advanced Campaign Management
 
@@ -208,10 +217,9 @@ _Adds credit ledger, inventory management, billing, and daily reporting. Same te
 
 | Sub‑feature | Description |
 |-------------|-------------|
-| Stock Enquiry | Owner sends “Stock \[product name\]” → the system replies with the current available quantity. |
+| Stock Enquiry | Owner sends “Stock [product name]” → the system replies with the current available quantity. |
 | Today’s Sales Enquiry | Owner sends “Sales today” → the system replies with the day’s total revenue. |
-| Customer Balance Enquiry | Owner sends “Due \[customer name\]” → the system replies with that customer’s outstanding balance. |
-
+| Customer Balance Enquiry | Owner sends “Due [customer name]” → the system replies with that customer’s outstanding balance. |
 
 ---
 
@@ -284,9 +292,9 @@ _Adds credit ledger, inventory management, billing, and daily reporting. Same te
 
 ---
 
-### 5.4 Phase 4 – AI & Voice for Low‑Literacy Users 
+### 5.4 Phase 4 – AI & Voice for Low‑Literacy Users (Months 19–24)
 
-### Module 5.4.1 – Voice‑Controlled Operations
+#### Module 5.4.1 – Voice‑Controlled Operations
 
 | Sub‑feature | Description |
 |-------------|-------------|
@@ -316,9 +324,25 @@ _Adds credit ledger, inventory management, billing, and daily reporting. Same te
 |-------------|-------------|
 | Non‑Textual Dashboard | All labels, buttons, and navigation elements are replaced with emojis and large icons. Designed for owners who cannot read any language. |
 
+#### **Module 5.4.5 – Business Improvement & Performance Analytics (New)**
+
+*This module helps business owners identify weaknesses, benchmark against peers, and receive actionable recommendations to grow revenue, reduce costs, and improve customer satisfaction.*
+
+| Sub‑feature | Description |
+|-------------|-------------|
+| **Revenue & Profitability Insights** | Automatically calculates daily, weekly, and monthly profit margins (revenue minus cost of goods sold, using owner‑provided cost prices). Highlights top‑performing products and loss‑making items. |
+| **Customer Lifetime Value (CLV) Score** | For each customer, the system computes their total spend, visit frequency, and average transaction value. Suggests high‑value customers who deserve loyalty rewards or personalised attention. |
+| **Peer Benchmarking (Anonymous)** | Compares the business’s key metrics (e.g., average order value, credit recovery rate, stock turnover) against anonymised aggregate data from similar businesses (same city, same industry). Alerts the owner if they fall below the 25th percentile. |
+| **Waste & Shrinkage Detection** | Flags discrepancies between stock sold (from billing) and stock purchased (from supplier orders). For example, if 100 kg of rice was bought but only 80 kg was sold across bills, the system alerts the owner about possible theft, spillage, or recording errors. |
+| **Optimal Reorder Recommendation** | Beyond simple low‑stock alerts, AI suggests the *exact quantity* to reorder for each product based on past sales velocity, upcoming seasonality, and supplier lead time. Prevents over‑stocking and under‑stocking. |
+| **Credit Risk Score for Each Customer** | Using payment history, average delay, and current overdue amount, the system assigns a credit risk score (0–100). Owners can use this to decide whether to extend more credit or demand upfront payment. |
+| **Automated Business Health Report (Monthly)** | On the 1st of every month, the owner receives a WhatsApp message with a simple health score (e.g., “Your business health is 72/100 – down 5 points from last month”). The report lists the top 3 areas for improvement (e.g., “Recover ₹12,000 from overdue customers” or “Restock 5 fast‑selling items”). |
+| **Promotional ROI Calculator** | For each broadcast campaign (Diwali offer, etc.), the system tracks how much revenue was generated from customers who were sent the message (by comparing purchase behaviour 7 days before vs 7 days after). Shows the owner exact return on investment: “Spent ₹200 on SMS, earned ₹5,000 from campaign – ROI 25x”. |
+| **Staff Performance Benchmarking** | If multiple staff members use the same Business Sahayak account, the system compares bill creation speed, error rate (e.g., cancelled bills), and customer ratings (if collected). Identifies the best‑performing staff for recognition and those needing training. |
+
 ---
 
-### 5.5 Phase 5 – Marketplace & Network Effects 
+### 5.5 Phase 5 – Marketplace & Network Effects (Months 25–36)
 
 #### Module 5.5.1 – Business‑to‑Business (B2B) Wholesale Marketplace
 
